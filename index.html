@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frontier: Last Fortress</title>
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud" class="hidden">
+    <div id="topbar">
+      <div class="chip"><i class="g"></i><span id="v-gold">0</span></div>
+      <div class="chip"><i class="w"></i><span id="v-wood">0</span></div>
+      <div class="chip"><i class="s"></i><span id="v-stone">0</span></div>
+      <div class="chip wave"><b id="wave-text">Подготовка</b><small id="wave-sub"></small></div>
+    </div>
+
+    <div id="objectives">
+      <div class="obj-title">Защитить крепость</div>
+      <div id="obj-build" class="obj"></div>
+      <div id="obj-wave" class="obj"></div>
+      <div id="obj-explore" class="obj"></div>
+    </div>
+
+    <canvas id="minimap"></canvas>
+    <div id="region-name"></div>
+
+    <div id="toasts"></div>
+    <div id="prompt"></div>
+    <div id="crosshair"></div>
+    <div id="harvest"><div id="harvest-fill"></div></div>
+
+    <div id="bars">
+      <div class="bar fort"><div id="fort-fill"></div><span id="fort-text"></span></div>
+      <div class="bar hp"><div id="hp-fill"></div></div>
+    </div>
+
+    <div id="hotbar"></div>
+    <div id="help">WASD — движение • Shift — бег • Пробел — прыжок • Мышь — камера • ЛКМ — удар • E — добыча • 1–4 — башня • U/R — улучшить/починить • N — волна • M — карта</div>
+  </div>
+
+  <div id="loading" class="screen">
+    <h1>FRONTIER</h1><h2>LAST FORTRESS</h2>
+    <p id="load-text">Генерация мира…</p>
+    <div class="progress"><div id="load-fill"></div></div>
+  </div>
+
+  <div id="menu" class="screen hidden">
+    <h1>FRONTIER</h1><h2>LAST FORTRESS</h2>
+    <p>Мир 5 × 5 км. Враги идут с четырёх направлений. Собирайте ресурсы, стройте башни и удержите крепость шесть волн.</p>
+    <button id="start">В бой</button>
+    <p class="small">Кликните по игре, чтобы захватить мышь • Esc — освободить мышь</p>
+  </div>
+
+  <div id="end" class="screen hidden">
+    <h1 id="end-title"></h1>
+    <p id="end-text"></p>
+    <button id="restart">Играть снова</button>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
